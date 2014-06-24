@@ -3,5 +3,5 @@ Screenshots
 
 Normal view
 ![Normal view](https://github.com/dossist/moinmoin-memodump/raw/master/test/memodump.png)
-Shrank view - collapsed navbar and swiped out sidebar
+Shrunk view - collapsed navbar and swiped out sidebar
 ![Narrow view](https://github.com/dossist/moinmoin-memodump/raw/master/test/memodump%20collapsed.png)
