@@ -15,9 +15,9 @@ You can customize the menu via following keys in `wikiconfig.py`.
     It will **override**, not be appended to, the default menu list.
 
 * `memodump_menu_def`  
-    A dictionary of menu item definitions. It has definitions of all entries,
-    including ones not actually used in menu.  
-    It will be appended to the default dictionary (or overwrite overlapping keys).
+    A dictionary of menu item definitions. Define this when you need detailed definitions of
+    menu entries.  
+    It will be appended to the default dictionary (or will overwrite overlapping keys).
 
 
 memodump_menuoverride
