@@ -1,3 +1,3 @@
 * [Screenshots](screenshots)
-* [Customization](customization)
+* [How to edit menu](editmenu)
 * [Tips](tips)
