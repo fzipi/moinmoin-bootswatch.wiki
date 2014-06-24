@@ -1,1 +1,0 @@
-<div style="float:right;">&copy; 2014 dossist.</div>
