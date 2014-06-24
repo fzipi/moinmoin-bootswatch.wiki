@@ -4,8 +4,8 @@ Trails and quick links
 They are moved into sidebar area, and will be displayed below the site-wide SideBar content if user has something to be shown.
 
 
-Logo
-----
+Site Logo
+---------
 
 If you use the default image logo, it's most likely that your logo will run off the navbar height.
 By disabling the logo, MoinMoin will use your site name as a text logo with a link to the FrontPage.
