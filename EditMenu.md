@@ -40,9 +40,9 @@ Example:
         '----',
         '===== Navi =====',
         'RecentChanges',       # not action name, but defined in menu_def
-        '----',
-        '===== Edit =====',
-        'RenamePage',          # action only available for users with permission to edit
+        '----',                # will automatically be removed if all entries below are removed
+        '===== Edit =====',    # same as above
+        'RenamePage',          # action only available for users with permission, automatically removed if unnecessary
         'DeletePage',          # same as above
         }
 ```
@@ -60,7 +60,7 @@ Names in this list are interpreted in several ways.
   Will pull information from the dictionary rather than automatically generate it.  
   Label string, link destination, query string and contextual removal can be controlled.
 
-Headers and separators are automatically culled if they have no normal entries between them.  
+Headers and separators are automatically culled if they have no entries between them.  
 Details on action name and defined name are below.
 
 
