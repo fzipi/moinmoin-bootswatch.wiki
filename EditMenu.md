@@ -60,7 +60,8 @@ Names in this list are interpreted in several ways.
   Will pull information from the dictionary rather than automatically generate it.  
   Label string, link destination, query string and contextual removal can be controlled.
 
-Details are below.
+Headers and separators are automatically culled if they have no normal entries between them.  
+Details on action name and defined name are below.
 
 
 ### Action names ###
