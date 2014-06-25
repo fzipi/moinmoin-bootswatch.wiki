@@ -92,7 +92,7 @@ Detailed description about dictionary will be found below.
 memodump_menu_def
 -----------------
 
-This dictionary will be merged into default dictionary, then names in the list `memodump_menuoverride` will be looked up on it to see if there is some data. If there is some, it will be used. If not, it will be automatically generated.
+Names in the list `memodump_menuoverride` will be looked up on this dictionary to see if there is some data. If there is some, it will be used. If not, data will be automatically generated.
 
 Example:
 
