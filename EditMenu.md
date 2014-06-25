@@ -19,7 +19,7 @@ You can customize the menu via following variables in `wikiconfig.py`.
 
 * `memodump_menu_def`  
     An optional dictionary of menu item definitions. Define this when you need detailed definitions of
-    menu entries, otherwise they are automatically generated (see below).  
+    menu entries, otherwise they are automatically generated. (described later)  
     It will be appended to the default dictionary (or will overwrite overlapping keys).
 
 
