@@ -44,7 +44,7 @@ Example:
         '===== Edit =====',
         'RenamePage',          # action only available for users with permission to edit
         'DeletePage',          # same as above
-    }
+        }
 ```
 
 Names in this list are interpreted in several ways.
