@@ -40,10 +40,10 @@ Example:
         '----',
         '===== Navi =====',
         'RecentChanges',       # not action name, but defined in menu_def
-        '----',                # will automatically be removed if all entries below are removed
+        '----',                # auto-removed if no entry below
         '===== Edit =====',    # same as above
-        'RenamePage',          # action only available for users with permission, automatically removed if unnecessary
-        'DeletePage',          # same as above
+        'RenamePage',          # action only available for users with permission,
+        'DeletePage',          # and auto-removed if unavailable
         }
 ```
 
