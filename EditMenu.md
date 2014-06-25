@@ -26,7 +26,7 @@ You can customize the menu via following variables in `wikiconfig.py`.
 memodump_menuoverride
 ---------------------
 
-Menu items are assembled in the order of this list.
+Menu items are assembled in the order they defined in this list.
 Details will be pulled (if any) from the definition dictionary, otherwise are automatically generated according to how item names are written.
 
 Example:
