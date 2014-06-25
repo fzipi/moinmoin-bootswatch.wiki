@@ -52,6 +52,8 @@ Names in this list are interpreted in several ways.
 
 ### Action names ###
 
+> In short, simply add an action name to the list and it will turn into a link to the given action.
+
 MoinMoin has additional functions called *action* which does various works besides normal page view such as editing pages, searches and setting user preferences. These can be accessed via query string in URL (e.g. `http://site/page?action=something`).
 
 You can simply add a name of an action to the list, and it will automatically turn into a link to the given action if:
@@ -59,15 +61,19 @@ You can simply add a name of an action to the list, and it will automatically tu
 * No entry was found in the dictionary
 * Or there was an entry for the name and there still was no information about link anchors (`'href'` and `'args'`) in the entry (giving `'title'` only will work)
 
+Please note that if given action is not allowed, the entry will be ignored.
 
-### Simple links ###
 
-A list item will turn into a link to given page if:
+### Other links ###
+
+> Define details in the dictionary to turn menu items into links to various pages.
+
+A list item will turn into a link to a page if:
 
 * You had an entry for a list item in the dictionary
-* And it contains information on `'href'` and/or `'args'`
+* And the entry contained information on `'href'` and/or `'args'`
 
-If `'href'` is omitted and only `'args'` is set, `'href'` will automatically set to the address of the current page.
+If `'href'` is omitted and only `'args'` is set, `'href'` will automatically be set to the address of the current page.
 
 
 memodump_menu_def
