@@ -5,7 +5,7 @@ The dropdown menu consists of links to useful pages and actions.
 You can define your own menu in `wikiconfig.py` and override the default one.
 
 Menu is built up from two variables: a list of menu items and a definition dictionary.
-The list consists of item names, while the dictionary carries detailed information (label, where to link to etc) on each name in the list.
+The list consists of names, while the dictionary carries detailed information (label, where to link to etc) on each name in the list.
 
 
 Config Variables
