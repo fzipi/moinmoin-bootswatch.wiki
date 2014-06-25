@@ -53,7 +53,7 @@ Names in this list are interpreted in several ways.
   Will turn into a link to the given action.
 * **Header title, e.g. `'== Header =='`**  
   Decorate the name in the way we do for headers in wiki syntax.
-* **Separator, e.g. `'----'` or `'__separator__'`**  
+* **Separator, e.g. `'----'`**  
   Again, just write what we do for rules in wiki syntax.  
   `'__separator__'` will also be accepted as a rule.
 * **A name defined in the dictionary**  
