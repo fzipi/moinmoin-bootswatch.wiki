@@ -44,7 +44,7 @@ Example:
         '===== Edit =====',    # same as above
         'RenamePage',          # action only available for users with permission,
         'DeletePage',          # and auto-removed if unavailable
-        }
+    }
 ```
 
 Names in this list are interpreted in several ways.
@@ -88,7 +88,21 @@ A list item will turn into a link to a page if:
 If `'href'` is omitted and only `'args'` is set, `'href'` will automatically be set to the address of the current page.
 Detailed description about dictionary will be found below.
 
+
 memodump_menu_def
 -----------------
 
+This dictionary will be merged into default dictionary, then names in the list `memodump_menuoverride` will be looked up on it to see if there is some data. If there is some, it will be used. If not, it will be automatically generated.
 
+Example:
+
+```python
+    memodump_menu_def = {
+        'raw': {
+            'title': u'Source Text',
+            'href': '',
+            'args': {},
+            'special': False,
+        }
+    }
+```
