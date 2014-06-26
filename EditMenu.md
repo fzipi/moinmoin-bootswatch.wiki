@@ -24,7 +24,7 @@ You can customize the menu via following variable and method in `wikiconfig.py`.
     otherwise they are automatically generated. (described later)  
     Returned dictionary will be appended to the default dictionary and will overwrite any overlapping keys.
 
-The default values in [the theme source][source] will serve as references.
+The default values in [the theme source][source] will serve as examples.
 
 [source]: https://github.com/dossist/moinmoin-memodump/blob/master/memodump.py#L563
 
