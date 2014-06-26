@@ -149,7 +149,7 @@ Example:
                 'title': _('Edit JapaneseDict'),
                 'href': page_japanese_dict.url(request),
                 'args': {'action': 'edit'},
-                'special': not request.menuIsEditablePage(page_japanese_dict) and 'removed',
+                'special': not request.memodumpIsEditablePage(page_japanese_dict) and 'removed',
             },
         }
         return dictionary
