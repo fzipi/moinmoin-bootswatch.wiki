@@ -67,12 +67,12 @@ Names in this list are interpreted in several ways.
   Label string, link destination, query string and contextual removal can be controlled.
 
 Headers and separators are automatically culled if they have no entries between them.  
-Details on action name and defined name are below.
+Details on the action name and the defined name are below.
 
 
 ### Action names ###
 
-MoinMoin has additional functions called *action* which does various works besides normal page view such as editing pages, searches and setting user preferences. These can be accessed via query string in URL (e.g. `http://site/page?action=something`).
+MoinMoin has additional functions called *action* which does various works besides normal page display such as editing pages, searches and setting user preferences. These can be accessed via query string in URL (e.g. `http://site/page?action=something`).
 
 You can simply add a name of an action to the list, and it will automatically turn into a link to the current page with given action if:
 
