@@ -3,4 +3,5 @@
 * [How to edit menu](EditMenu)
 * [Sidebar](SideBar)
 * [Other customization](MiscCustomization)
+* [UI Translation](Translation)
 * [Tips](Tips)
