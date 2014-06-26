@@ -3,6 +3,8 @@
 Editing Menu
 ============
 
+**Basic knowledge of Python coding is required!**
+
 The dropdown menu consists of links to useful pages and actions.
 You can define your own menu in `wikiconfig.py` and override the default one.
 
@@ -10,19 +12,20 @@ Menu is built up from two variables: a list of menu items and a definition dicti
 The list consists of names, while the dictionary carries detailed information (label, where to link to etc) on each name in the list.
 
 
-Config Variables
-----------------
+Config
+------
 
-You can customize the menu via following variables in `wikiconfig.py`.
+You can customize the menu via following variable and method in `wikiconfig.py`.
 
 * `memodump_menuoverride`  
     A list of strings which defines menu itself.  
     It will **override**, not be appended to, the default menu list.
 
-* `memodump_menu_def`  
-    An optional dictionary of menu item definitions. Define this when you need detailed definitions of
-    menu entries, otherwise they are automatically generated. (described later)  
-    It will be appended to the default dictionary and will overwrite any overlapping keys.
+* `memodump_menu_def(request)`  
+    An optional method to return a dictionary of menu item definitions.  
+    Define this when you need detailed definitions of menu entries,
+    otherwise they are automatically generated. (described later)  
+    Returned dictionary will be appended to the default dictionary and will overwrite any overlapping keys.
 
 
 memodump_menuoverride
@@ -40,9 +43,9 @@ Example:
         'raw',                 # action name
         'print',               # action name
         '----',
-        '===== Navi =====',
+        '===== Navigation =====',
         'RecentChanges',       # not action name, but defined in menu_def
-        '----',                # auto-removed if no entry below
+        '----',                # auto-removed if there is no entry below
         '===== Edit =====',    # same as above
         'RenamePage',          # action only available for users with permission,
         'DeletePage',          # and auto-removed if unavailable
@@ -75,36 +78,79 @@ You can simply add a name of an action to the list, and it will automatically tu
 * No entry was found in the dictionary
 * Or there was an entry for the name and there still was no information about link destination (`'href'` and `'args'`) in the entry (giving `'title'` only will work)
 
-Please note that if given action is not allowed, the item will be ignored.
+If given action is not allowed, that item will be ignored.
 
 
 ### Names defined in the dictionary ###
 
-> Define details in the dictionary to turn menu items into links to various pages.
+> Define details in the dictionary to turn menu items into manually tailored links.
 
 A list item will turn into a link to a page if:
 
-* You had an entry for a list item in the dictionary
+* You had an entry for the item in the dictionary
 * And the entry contained information on `'href'` and/or `'args'`
 
 If `'href'` is omitted and only `'args'` is set, `'href'` will automatically be set to the address of the current page.
-Detailed description about dictionary will be found below.
+Details on dictionary will be described below.
 
 
-memodump_menu_def
------------------
+memodump_menu_def(request)
+--------------------------
 
-Names in the list `memodump_menuoverride` will be looked up on this dictionary to see if there is some data. If there is some, it will be used. If not, data will be automatically generated.
+Optionally, define a method which returns a definitions dictionary which will be merged into the default one held in theme source.
+Names in the list `memodump_menuoverride` will be looked up on the dictionary to see if there is some data. If there is some, it will be used. If not, data will be automatically generated.
 
 Example:
 
 ```python
-    memodump_menu_def = {
-        'raw': {
-            'title': u'Source Text',
-            'href': '',
-            'args': {},
-            'special': False,
+   def memodump_menu_def(self, request):
+        _ = request.getText   # for localized text
+
+        dictionary = {
+            'raw': {
+                'title': _('Raw Text'), # _('text') to get localized 'text'
+                'href': '', # False values or nonexistent for current page
+                'args': {},
+                'special': False, # False for normal display
+            },
         }
-    }
+        return dictionary
+```
+
+### title ###
+
+### Advanced Example ###
+
+```python
+   def memodump_menu_def(self, request):
+        _ = request.getText   # for localized text
+        d = request.themedict # holds useful data such as current page
+        page = d['page']      # current page object
+        rev = request.rev     # revision of current page
+
+        from MoinMoin.Page import Page
+        page_japanese_dict = Page(request, u'JapaneseDict')
+
+        dictionary = {
+            # you can add actions manually even if key doesn't match action name
+            'another_raw': {
+                'title': _('Raw Text'),
+                # url of the current page
+                # not needed as this is auto generated for the current page
+#               'href': page.url(request),
+                # specify raw action manually
+                # we need 'rev' in case page is not the newest revision
+                'args': {'action': 'raw', 'rev': rev},
+                # if action is not available, display a disabled link rather than remove it
+                # if action is available, this field becomes False
+                'special': not request.memodumpIsAvailableAction(page, 'raw') and 'disabled',
+            },
+            'editJapaneseDict': {
+                'title': _('Edit JapaneseDict'),
+                'href': page_japanese_dict.url(request),
+                'args': {'action': 'edit'},
+                'special': not request.menuIsEditablePage(page_japanese_dict) and 'removed',
+            },
+        }
+        return dictionary
 ```
