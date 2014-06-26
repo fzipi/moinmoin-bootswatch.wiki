@@ -1,4 +1,5 @@
 * [Top](Home)
 * [Screenshots](Screenshots)
 * [How to edit menu](EditMenu)
+* [Sidebar](SideBar)
 * [Tips](Tips)
