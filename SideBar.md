@@ -28,3 +28,23 @@ Add this line at the top of the page which you want your customized sidebar on (
 You can include original site-wide sidebar in the per-page sidebar:
 
     <<Include(SideBar)>>
+
+
+Per-user sidebar
+----------------
+
+You can have per-user area in sidebar.
+
+* First, make a snippet of sidebar which is only visible from certain user(s). (e.g. user/SideBar)
+
+  ```
+  # acl user:read,write,delete,revert,admin All:
+  ==== Per-user Menu ====
+  * [[user]]
+  ```
+
+* Then, include it in the site-wide sidebar.
+
+  ```
+  <<Include(user/SideBar)>>
+  ```
