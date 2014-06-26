@@ -2,4 +2,5 @@
 * [Screenshots](Screenshots)
 * [How to edit menu](EditMenu)
 * [Sidebar](SideBar)
+* [Other customization](MiscCustomization)
 * [Tips](Tips)
