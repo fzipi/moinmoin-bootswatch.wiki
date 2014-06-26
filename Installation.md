@@ -32,7 +32,9 @@ How to use
 
 There are two ways to apply the theme.
 
-### As your personal theme, keeping default theme unchanged ###
+### As your personal theme ###
+
+If you want to keep the default theme unchanged, go for this.
 
 * Log into your wiki and go to user preferences page.
   (**Settings** near the upper left corner, then **Preferences**)
