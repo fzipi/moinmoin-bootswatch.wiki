@@ -1,4 +1,5 @@
-* [Top](Home)
+### Get started ###
+* [Home](Home)
 * [Screenshots](Screenshots)
 * [Installation](Installation)
 
