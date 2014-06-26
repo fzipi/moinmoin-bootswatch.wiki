@@ -30,6 +30,6 @@ For example, here is my `JapaneseDict` page.
  Sidebar:: サイドバー
 ```
 
-* Entries must be definition lists, and they must be on the first-level.
+* Entries must be styled as definition lists, and they must be on the first-level.
   Leading space and space after `::` is mandatory.
 * Everything else will be ignored.
