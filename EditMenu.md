@@ -39,7 +39,7 @@ Example:
 
 ```python
     memodump_menuoverride = {
-        '----',       # horizontal rule
+        '----',                # horizontal rule
         '===== Display =====', # menu header
         'raw',                 # action name
         'print',               # action name
