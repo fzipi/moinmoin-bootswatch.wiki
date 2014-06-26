@@ -4,6 +4,12 @@ Trails and quick links
 They are moved into sidebar area, and will be displayed below the site-wide SideBar content if user has something to be shown.
 
 
+UI Translation
+--------------
+
+If your default language is not `en`, some UI string will be left untranslated, resulting in weird look. To get them translated in other languages, consider making [WikiDictionary](http://moinmo.in/HelpOnDictionaries) pages on your wiki.
+
+
 Site Logo
 ---------
 
