@@ -10,7 +10,7 @@ Trails and quick links
 They are moved into sidebar area, and will be displayed below the site-wide SideBar content if user has something to be shown.
 
 
-Site Logo
+Site logo
 ---------
 
 If you use the default image logo, it's most likely that your logo will run off the navbar height.
@@ -31,4 +31,4 @@ If you use the latest code of MoinMoin (as of June 2014) [from the repository](h
         backlink_method = lambda self, req: 'pagelink'
 
 This is not specific for this theme, but viable for other themes as well.
-Please note that this is not implemented in 1.9.7. Will work only with the latest code pulled directly from the repository.
+Please note that this is not implemented in MoinMoin 1.9.7. Will work only with the latest code pulled directly from the repository (as of June 2014).
