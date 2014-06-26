@@ -5,10 +5,9 @@ Editing Menu
 
 **Basic knowledge of Python coding is required!**
 
-The dropdown menu consists of links to useful pages and actions.
 You can define your own menu in `wikiconfig.py` and override the default one.
 
-Menu is built up from two variables: a list of menu items and a definition dictionary.
+Menu is built up from two variables: a list and a dictionary.
 The list consists of names, while the dictionary carries detailed information (label, where to link to etc) on each name in the list.
 
 
@@ -117,9 +116,54 @@ Example:
         return dictionary
 ```
 
+`'raw'` is a name in the list `memodump_menuoverride` that you want to define details about.
+
 ### title ###
 
-### Advanced Example ###
+Label for the item. Use `request.getText()` to get a translated string.
+
+
+### href ###
+
+Link destination. Omit this or set a False value (False, None, '', etc) to automatically use the URL of the current page.
+
+
+### args ###
+
+A dictionary which defines query string.
+e.g.
+
+```python
+{'action': 'edit', 'editor': 'text'}
+```
+will generate
+```python
+'?action=edit&editor=text'
+```
+and append it to the end of href.
+
+Omit both `href` and `args` (or set False values on them) to have the key interpreted as an action name and get both `href` and `args` automatically generated.
+
+
+### special ###
+
+Controls how item will be displayed. It could be:
+
+* `False`  
+  Normal display
+* `'removed'`  
+  Completely removed
+* `'disabled'`  
+  Show disabled link with grayed-out text
+* `'header'`  
+  Show header string. You can get a header without this, see sections above.
+* `'separator'`
+  Show a horizontal rule.
+
+Examples to use this feature is found below.
+
+
+### Advanced example ###
 
 ```python
    def memodump_menu_def(self, request):
@@ -145,6 +189,7 @@ Example:
                 # if action is available, this field becomes False
                 'special': not request.memodumpIsAvailableAction(page, 'raw') and 'disabled',
             },
+            # edit link to a page named JapaneseDict.
             'editJapaneseDict': {
                 'title': _('Edit JapaneseDict'),
                 'href': page_japanese_dict.url(request),
@@ -154,3 +199,13 @@ Example:
         }
         return dictionary
 ```
+
+
+### Utility methods in request object ###
+
+Following utility methods will be added to request object by memodump theme.
+
+* `request.memodumpIsAvailableAction(page, action)`  
+  Returns True if action for page is available for current user, otherwise returns False.
+* `request.memodumpIsEditablePage(page)`  
+  Returns True if page is editable by current user, otherwise returns False.
