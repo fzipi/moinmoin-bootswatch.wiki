@@ -7,6 +7,7 @@ If your default language is not `en`, some UI strings will be left untranslated,
 WikiDictionary
 --------------
 
+You can have translation table in wiki pages named in special ways.
 By default, these pages are named like `JapaneseDict`, where `Japanese` indicates language.
 For other languages, page names will be `GermanDict`, `FrenchDict` and so on.
 
@@ -14,7 +15,7 @@ For other languages, page names will be `GermanDict`, `FrenchDict` and so on.
 Sample
 ------
 
-For example, here is my `JapaneseDict`.
+For example, here is my `JapaneseDict` page.
 
 ```
 #format wiki
