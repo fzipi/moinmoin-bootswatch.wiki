@@ -63,7 +63,7 @@ Names in this list are interpreted in several ways.
   Again, just write what we do for rules in wiki syntax.  
   `'__separator__'` will also be accepted as a rule.
 * **A name defined in the dictionary**  
-  Will pull information from the dictionary rather than automatically generate it.  
+  Will pull information from the dictionary rather than automatically generate some.  
   Label string, link destination, query string and contextual removal can be controlled.
 
 Headers and separators are automatically culled if they have no entries between them.  
