@@ -1,7 +1,12 @@
 * [Top](Home)
 * [Screenshots](Screenshots)
-* [How to edit menu](EditMenu)
-* [Sidebar](SideBar)
-* [Other customization](MiscCustomization)
-* [UI Translation](Translation)
+* [Installation](Installation)
+
+### Tips ###
 * [Tips](Tips)
+* [UI Translation](Translation)
+
+### Customization ###
+* [Sidebar](SideBar)
+* [How to edit menu](EditMenu)
+* [Misc. customization](MiscCustomization)
