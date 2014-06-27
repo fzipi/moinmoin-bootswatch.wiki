@@ -26,8 +26,6 @@ For example, here is my `JapaneseDict` page.
  Edit SideBar:: サイドバー編集
  Trail:: 最近見た5件
  Help:: ヘルプ
- Administration:: 管理
- Sidebar:: サイドバー
 ```
 
 * Entries must be styled as [definition lists](http://moinmo.in/HelpOnLists#Definition_Lists), and they must be on the first-level.  
