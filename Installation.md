@@ -15,12 +15,7 @@ Install
 
         cp -a memodump YourMoinDirectory/MoinMoin/web/static/htdocs/
     
-4. Copy image files for default *modernized* theme into memodump directory.
-
-        cd YourMoinDirectory/MoinMoin/web/static/htdocs
-        cp -a modernized/img memodump/
-
-5. Done!
+4. Done!
    If you run MoinMoin in a server, you might have to terminate running MoinMoin processes to reflect changes.  
    e.g. On Ubuntu:
    
