@@ -25,6 +25,7 @@ Just comment out `logo_string` in `wikiconfig.py`:
 #   logo_string = ...
 ```
 
+
 I don't like backlinks!
 -----------------------
 
@@ -36,3 +37,12 @@ If you use the latest code of MoinMoin (as of June 2014) [from the repository](h
 
 This is not specific for this theme, but viable for other themes as well.
 Please note that this is not implemented in MoinMoin 1.9.7. Will work only with the latest code pulled directly from the repository (as of June 2014).
+
+
+Alternative install method for easier updating
+----------------------------------------------
+
+For people who are familiar with filesystem and permissions, making symbolic links of theme files instead of actually copying the files is an alternative method to install.
+In this way, it is easier to keep the theme up-to-date via git.
+
+But please notice that someone could replace files with bad intent if permissions for them are not set properly. If you are not used to permissions, please choose the normal install method.
