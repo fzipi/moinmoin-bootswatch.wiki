@@ -1,17 +1,23 @@
 Screenshots
 ===========
 
-Normal view
 ![Normal view](memodump.png)
-Mobile view - Collapsed sidebar/navbar (left picture) and sidebar pulled in (right picture)
+Normal view
+
 ![Mobile view](mobile1.png)
-Mobile view - Landscape
+Mobile view - Collapsed sidebar/navbar (left picture) and sidebar pulled in (right picture)
+
 ![Mobile landscape view](mobile2.png)
-Edit screen
+Mobile view - Landscape
+
 ![Edit screen](edit.png)
-RecentChanges
+Edit screen
+
 ![RecentChanges](RecentChanges.png)
-FindPage
+RecentChanges
+
 ![FindPage](FindPage.png)
-Page diff
+FindPage
+
 ![Diff](Diff.png)
+Page diff
