@@ -10,9 +10,6 @@ memodump is a simple theme for [MoinMoin][] 1.9 based on Twitter Bootstrap.
 * Editable sidebar and menu
 * Responsive sidebar and navbar
 
-Contents
---------
-
 ### Overview ###
 
 * [Screenshots](Screenshots)
