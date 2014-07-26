@@ -4,10 +4,10 @@ Screenshots
 > ![Normal view](memodump.png)
 > Normal view
 
-----
+ 
 
-![Mobile view](mobile1.png)
-Mobile view - Collapsed sidebar/navbar (left picture) and sidebar pulled in (right picture)
+> ![Mobile view](mobile1.png)
+> Mobile view - Collapsed sidebar/navbar (left picture) and sidebar pulled in (right picture)
 
 ----
 
