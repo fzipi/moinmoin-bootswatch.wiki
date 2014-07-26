@@ -1,8 +1,8 @@
 Screenshots
 ===========
 
-![Normal view](memodump.png)
-Normal view
+> ![Normal view](memodump.png)
+> Normal view
 
 ----
 
