@@ -33,7 +33,7 @@ memodump_menuoverride
 ---------------------
 
 Menu items are assembled in the order they defined in this list.
-Details will be pulled (if any) from the definition dictionary, otherwise are automatically generated according to how item names are written.
+Details will be pulled (if any) from the definition dictionary, otherwise they are automatically generated according to how item names are defined.
 
 Example:
 
