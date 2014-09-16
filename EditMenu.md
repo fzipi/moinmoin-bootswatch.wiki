@@ -38,7 +38,7 @@ Details will be pulled (if any) from the definition dictionary, otherwise are au
 Example:
 
 ```python
-    memodump_menuoverride = {
+    memodump_menuoverride = [
         '----',                # horizontal rule
         '===== Display =====', # menu header
         'raw',                 # action name
@@ -50,7 +50,7 @@ Example:
         '===== Edit =====',    # same as above
         'RenamePage',          # action only available for users with permission,
         'DeletePage',          # and auto-removed if unavailable
-    }
+    ]
 ```
 
 Names in this list are interpreted in several ways.
