@@ -14,11 +14,11 @@ Config
 
 You can customize the menu via following variable and method in `wikiconfig.py`.
 
-* `memodump_menuoverride`  
+* `bootswatch_menuoverride`  
     A list of strings which defines menu itself.  
     It will **override**, not be appended to, the default menu list.
 
-* `memodump_menu_def(request)`  
+* `bootswatch_menu_def(request)`  
     An optional method to return a dictionary of menu item definitions.  
     Define this when you need detailed definitions of menu entries,
     otherwise they are automatically generated. (described later)  
@@ -26,10 +26,10 @@ You can customize the menu via following variable and method in `wikiconfig.py`.
 
 The default values in [the theme source][source] will serve as examples.
 
-[source]: https://github.com/dossist/moinmoin-memodump/blob/master/memodump.py#L563
+[source]: https://github.com/dossist/moinmoin-bootswatch/blob/master/bootswatch.py#L563
 
 
-memodump_menuoverride
+bootswatch_menuoverride
 ---------------------
 
 Menu items are assembled in the order they defined in this list.
@@ -38,7 +38,7 @@ Details will be pulled (if any) from the definition dictionary, otherwise they a
 Example:
 
 ```python
-    memodump_menuoverride = [
+    bootswatch_menuoverride = [
         '----',                # horizontal rule
         '===== Display =====', # menu header
         'raw',                 # action name
@@ -95,16 +95,16 @@ If `'href'` is omitted and only `'args'` is set, `'href'` will automatically be 
 Details on dictionary will be described below.
 
 
-memodump_menu_def(request)
+bootswatch_menu_def(request)
 --------------------------
 
 Optionally, define a method which returns a definitions dictionary which will be merged into the default one held in theme source.
-Names in the list `memodump_menuoverride` will be looked up on the dictionary to see if there is some data. If there is some, it will be used. If not, data will be automatically generated.
+Names in the list `bootswatch_menuoverride` will be looked up on the dictionary to see if there is some data. If there is some, it will be used. If not, data will be automatically generated.
 
 Example:
 
 ```python
-   def memodump_menu_def(self, request):
+   def bootswatch_menu_def(self, request):
         _ = request.getText   # for localized text
 
         dictionary = {
@@ -118,7 +118,7 @@ Example:
         return dictionary
 ```
 
-`'raw'` is a name in the list `memodump_menuoverride` that you want to define details about.
+`'raw'` is a name in the list `bootswatch_menuoverride` that you want to define details about.
 
 ### title ###
 
@@ -168,7 +168,7 @@ Examples to use this feature is found below.
 ### Advanced example ###
 
 ```python
-   def memodump_menu_def(self, request):
+   def bootswatch_menu_def(self, request):
         _ = request.getText   # for localized text
         d = request.themedict # holds useful data such as current page
         page = d['page']      # current page object
@@ -189,14 +189,14 @@ Examples to use this feature is found below.
                 'args': {'action': 'raw', 'rev': rev},
                 # if action is not available, display a disabled link rather than remove it
                 # if action is available, this field becomes False
-                'special': not request.memodumpIsAvailableAction(page, 'raw') and 'disabled',
+                'special': not request.bootswatchIsAvailableAction(page, 'raw') and 'disabled',
             },
             # edit link to a page named JapaneseDict.
             'editJapaneseDict': {
                 'title': _('Edit JapaneseDict'),
                 'href': page_japanese_dict.url(request),
                 'args': {'action': 'edit'},
-                'special': not request.memodumpIsEditablePage(page_japanese_dict) and 'removed',
+                'special': not request.bootswatchIsEditablePage(page_japanese_dict) and 'removed',
             },
         }
         return dictionary
@@ -205,9 +205,9 @@ Examples to use this feature is found below.
 
 ### Utility methods in request object ###
 
-Following utility methods will be added to request object by memodump theme.
+Following utility methods will be added to request object by bootswatch theme.
 
-* `request.memodumpIsAvailableAction(page, action)`  
+* `request.bootswatchIsAvailableAction(page, action)`  
   Returns True if action for page is available for current user, otherwise returns False.
-* `request.memodumpIsEditablePage(page)`  
+* `request.bootswatchIsEditablePage(page)`  
   Returns True if page is editable by current user, otherwise returns False.

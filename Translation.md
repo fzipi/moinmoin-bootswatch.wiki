@@ -20,7 +20,7 @@ For example, here is my `JapaneseDict` page.
 ```
 #format wiki
 
-=== memodump UI (this line is ignored) ===
+=== bootswatch UI (this line is ignored) ===
  Navigation:: ナビゲーション
  Menu:: メニュー
  Edit SideBar:: サイドバー編集

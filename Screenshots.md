@@ -1,8 +1,43 @@
 Screenshots
 ===========
 
-![Normal view](memodump.png)
+![Normal view](Cerulean.png)
 Normal view
+
+<br />
+
+![Cosmo](Cosmo.png)
+Cosmo
+
+<br />
+
+![Cyborg](Cyborg.png)
+Cyborg
+
+<br />
+
+![Darkly](Darkly.png)
+Darkly
+
+<br />
+
+![Flatly](Flatly.png)
+Flatly
+
+<br />
+
+![Journal](Journal.png)
+Journal
+
+<br />
+
+![Lumen](Lumen.png)
+Lumen
+
+<br />
+
+![Paper](Paper.png)
+Paper
 
 <br />
 

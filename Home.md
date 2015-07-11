@@ -1,12 +1,12 @@
-moinmoin-memodump
-=================
+moinmoin-bootswatch
+===================
 
-memodump is a simple theme for [MoinMoin][] 1.9 based on Twitter Bootstrap.
+bootswatch is a simple theme for [MoinMoin][] 1.9 based on memodump (Twitter Bootstrap).
 
 [MoinMoin]: https://moinmo.in/
 
 ### Features ###
-* Plain Twitter Bootstrap look
+* Any Bootswatch look
 * Editable sidebar and menu
 * Responsive sidebar and navbar
 
